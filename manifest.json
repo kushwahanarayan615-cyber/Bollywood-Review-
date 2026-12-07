@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Bollywood Review",
+  "short_name": "Bollywood",
+  "description": "Bollywood Movies Reviews, Ratings and Latest Movies",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0d12",
+  "theme_color": "#0d0d12",
+  "categories": ["entertainment", "movies"]
+}
